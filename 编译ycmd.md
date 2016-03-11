@@ -1,4 +1,4 @@
-Welcome to the ycmd wiki!
+http://blog.csdn.net/chris_linchen/article/details/46896495
 
 emerge sys-devel/clang
 
