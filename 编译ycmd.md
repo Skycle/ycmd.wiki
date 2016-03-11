@@ -1,5 +1,6 @@
 Welcome to the ycmd wiki!
 
+emerge sys-devel/clang
 
 git submodule update --init --recursive  
 ./build.py --clang-completer --system-libclang  
